@@ -28,7 +28,7 @@
       <div class="container">
         <div class="section-header">
           <h1>Mon profil</h1>
-        </div
+        </div>
 
         <!-- Cartes principales -->
         <div class="profile-content">
@@ -44,16 +44,16 @@
             <p>Découvrir mon parcours</p>
 
             <!-- Boutons existants -->
-            <div class="profile-actions" D>
+            <div class="profile-actions">
               <a
-                href="/Portfolio/Documents/CV Marie_RICHARD.pdf"
+                href="/Portfolio/Documents/CV%20Marie_RICHARD.pdf"
                 class="btn-profile btn-view"
                 target="_blank"
               >
                 <i class="fas fa-eye"></i> Voir le CV
               </a>
               <a
-                href="/Portfolio/Documents/CV Marie_RICHARD.pdf"
+                href="/Portfolio/Documents/CV%20Marie_RICHARD.pdf"
                 class="btn-profile btn-download"
                 download
               >
@@ -89,7 +89,7 @@
             <h3>GitHub</h3>
             <p>Explorez mes projets</p>
             <a
-              href="https://github.com/Marie1110r?tab=projects"
+              href="https://github.com/Marie1110r"
               class="btn-profile btn-github"
               target="_blank"
             >
@@ -105,24 +105,36 @@
             <div class="bio-header">
               <img
                 src="/Portfolio/Images/Photo_CV.png"
-                alt="Photo de profil"
+                alt="Photo de Marie Richard"
                 class="bio-photo"
               />
               <div class="bio-info">
                 <h2>Marie RICHARD</h2>
-                <p class="bio-title">Etudiante | BTS CIEL</p>
+                <p class="bio-title">Étudiante en L2 informatique</p>
               </div>
             </div>
 
             <div class="bio-text">
               <h3>À propos de moi</h3>
-              <p>...</p>
+              <p>
+                J'ai découvert l'informatique au lycée avec la NSI. J'ai ensuite
+                passé deux ans en alternance chez CIM pendant mon BTS CIEL, à
+                faire du support, de l'administration de parc et des requêtes
+                Sage X3 pour une quarantaine d'utilisateurs. En cours, on me
+                confiait souvent le rôle de cheffe de projet.
+              </p>
+              <p>
+                Aujourd'hui en L2 à Évry, je me tourne vers la cybersécurité,
+                surtout le pentest et le forensic : j'aime comprendre un
+                problème jusqu'au bout. Je cherche une école d'ingénieur en
+                alternance pour aller plus loin dans cette voie.
+              </p>
             </div>
 
             <div class="quick-info">
               <div class="info-item">
                 <i class="fas fa-map-marker-alt"></i>
-                <span>Paris, France</span>
+                <span>Essonne, Île-de-France</span>
               </div>
               <div class="info-item">
                 <i class="fas fa-envelope"></i>
@@ -130,7 +142,7 @@
               </div>
               <div class="info-item">
                 <i class="fas fa-graduation-cap"></i>
-                <span>Diplôme BTS CIEL</span>
+                <span>L2 informatique</span>
               </div>
               <div class="info-item">
                 <i class="fas fa-briefcase"></i>
@@ -139,16 +151,44 @@
             </div>
           </div>
         </div>
+
+        <!-- Parcours -->
+        <div class="timeline-section">
+          <h2>Parcours</h2>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <p class="timeline-date">2026 - aujourd'hui</p>
+              <h3>Licence informatique (L2)</h3>
+              <p>Université d'Évry</p>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-date">2024 - 2026</p>
+              <h3>Alternance chez CIM (BTS CIEL)</h3>
+              <p>
+                Support et administration d'un parc d'environ 40 utilisateurs,
+                requêtes sur Sage X3, étude comparative de gestionnaires de mots
+                de passe (KeePass et LockPass).
+              </p>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-date">En parallèle</p>
+              <h3>Certifications en cybersécurité</h3>
+              <p>
+                Préparation de la certification Security+ et du eJPT, pratique
+                des outils de pentest.
+              </p>
+            </li>
+          </ol>
+        </div>
       </div>
     </section>
 
-        <!-- Formes décoratives -->
-    <div class="floating-shapes">
+    <!-- Formes décoratives -->
+    <div class="floating-shapes" aria-hidden="true">
       <div class="shape shape-1"></div>
       <div class="shape shape-2"></div>
       <div class="shape shape-3"></div>
     </div>
 
-    <script src="/script.js"></script>
   </body>
 </html>

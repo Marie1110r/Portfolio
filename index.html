@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mon Portfolio</title>
+    <title>Marie Richard - Portfolio</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <!-- Navigation -->
     <nav>
-      <a href="#" class="logo">Portfolio</a>
+      <a href="index.html" class="logo">Portfolio</a>
       <ul class="nav-links">
-        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html" class="active">Accueil</a></li>
         <li><a href="Pages/Projets/projets.html">Projets</a></li>
         <li><a href="Pages/Contact/contact.html#contact">Contact</a></li>
         <li><a href="Pages/Profil/Profil.html#profil">Profil</a></li>
@@ -20,70 +20,70 @@
 
     <!-- Hero Section -->
     <section class="hero" id="accueil">
-      <!-- Bulles animées en arrière-plan -->
-      <div class="bubbles-container">
+      <!-- Bulles décoratives : liens vers les projets, hors du clavier et des lecteurs d'écran -->
+      <div class="bubbles-container" aria-hidden="true">
         <a
-          href="Pages/Projets/Projets.html#projets"
+          href="Pages/Projets/projets.html"
           class="bubble bubble-lang bubble-1"
+          tabindex="-1"
         >
           <span class="lang-icon">Python</span>
         </a>
 
-        <!-- Bulles de langages (tailles variées) -->
         <a
-          href="Pages/Projets/Projets.html#projets"
+          href="Pages/Projets/projets.html"
           class="bubble bubble-lang bubble-2"
+          tabindex="-1"
         >
-          <span class="lang-icon">HTML</span>
+          <span class="lang-icon">SQL</span>
         </a>
 
         <a
-          href="Pages/Projets/Projets.html#projets"
+          href="Pages/Projets/projets.html"
           class="bubble bubble-lang bubble-3"
-        >
-          <span class="lang-icon">CSS</span>
-        </a>
-
-        <a
-          href="Pages/Projets/Projets.html#projets"
-          class="bubble bubble-lang bubble-4"
+          tabindex="-1"
         >
           <span class="lang-icon">JavaScript</span>
         </a>
 
         <a
-          href="Pages/Projets/Projets.html#projets"
+          href="Pages/Projets/projets.html"
+          class="bubble bubble-lang bubble-4"
+          tabindex="-1"
+        >
+          <span class="lang-icon">HTML/CSS</span>
+        </a>
+
+        <a
+          href="Pages/Projets/projets.html"
           class="bubble bubble-lang bubble-5"
-        >
-          <span class="lang-icon">Python</span>
-        </a>
-
-        <a
-          href="Pages/Projets/Projets.html#projets"
-          class="bubble bubble-lang bubble-6"
-        >
-          <span class="lang-icon">Flutter</span>
-        </a>
-
-        <a
-          href="Pages/Projets/Projets.html#projets"
-          class="bubble bubble-lang bubble-7"
-        >
-          <span class="lang-icon">Node.js</span>
-        </a>
-
-        <a
-          href="Pages/Projets/Projets.html#projets"
-          class="bubble bubble-lang bubble-8"
+          tabindex="-1"
         >
           <span class="lang-icon">C/C++</span>
         </a>
 
         <a
-          href="Pages/Projets/Projets.html#projets"
-          class="bubble bubble-lang bubble-9"
+          href="Pages/Projets/projets.html"
+          class="bubble bubble-lang bubble-6"
+          tabindex="-1"
         >
-          <span class="lang-icon">SQL</span>
+          <span class="lang-icon">Arduino</span>
+        </a>
+
+        <a
+          href="Pages/Projets/projets.html"
+          class="bubble bubble-lang bubble-7"
+          tabindex="-1"
+        >
+          <span class="lang-icon">Django</span>
+        </a>
+
+        <a
+          href="Pages/Projets/projets.html"
+          class="bubble bubble-lang bubble-8"
+          tabindex="-1"
+        >
+          <span class="lang-icon">Kotlin</span>
         </a>
       </div>
 
@@ -93,7 +93,13 @@
           Bonjour, je suis
           <span>Marie</span>
         </h1>
-        <p>Etudiante | BTS CIEL</p>
+        <p class="hero-subtitle">
+          Étudiante en L2 informatique à l'université d'Évry
+        </p>
+        <p class="hero-goal">
+          Je cherche une alternance en école d'ingénieur, avec la cybersécurité
+          en ligne de mire.
+        </p>
         <div class="cta-buttons">
           <a href="Pages/Projets/projets.html" class="btn btn-primary"
             >Voir mes projets</a

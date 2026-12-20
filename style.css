@@ -5,6 +5,9 @@
   --color-accent: #bd83b8;
   --color-light: #f5d7db;
   --color-warm: #f1916d;
+  /* Bleu nuit très foncé : texte sur les fonds rose/orange (contraste AA) */
+  --color-ink: #10203a;
+  --focus-ring: 3px solid var(--color-light);
 }
 
 /* ========== RESET ========== */
@@ -116,8 +119,10 @@ nav {
 
 .bubble {
   position: absolute;
-  width: var(--size);
-  height: var(--size);
+  --bubble-size: calc(var(--size) * var(--scale, 1));
+  width: var(--bubble-size);
+  height: var(--bubble-size);
+  opacity: 0.55;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -153,13 +158,15 @@ nav {
 
 /* Bulles de langages */
 .bubble-lang {
-  transition: all 0.3s ease;
+  transition: opacity 0.3s ease, background-color 0.3s ease,
+    border-color 0.3s ease;
   cursor: pointer;
   pointer-events: all;
 }
 
 .bubble-lang:hover {
-  background: rgba(189, 131, 184, 0.2); 
+  opacity: 1;
+  background: rgba(189, 131, 184, 0.2);
   border-color: var(--color-accent);
   transform: translate(-50%, -50%) scale(1.1);
 }
@@ -169,14 +176,15 @@ nav {
   opacity: 1;
 }
 .lang-icon {
-  font-size: calc(var(--size) * 0.2);
+  font-size: calc(var(--bubble-size) * 0.18);
   font-weight: bold;
   color: var(--color-light);
   text-align: center;
-  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1); /* Ombre plus légère */
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
   padding: 10px;
-  opacity: 0.3; /* AJOUTE CECI : le texte sera à 30% d'opacité par défaut */
-  transition: opacity 0.3s ease; /* Pour une transition douce au survol */
+  /* Texte discret : les bulles restent un décor */
+  opacity: 0.35;
+  transition: opacity 0.3s ease;
 }
 
 /* ========== CONTENU HERO ========== */
@@ -203,10 +211,20 @@ nav {
 
 .hero-content p {
   font-size: 20px;
-  margin-bottom: 40px;
   color: var(--color-light);
-  opacity: 0.9;
   animation: fadeInUp 1s ease-out 0.3s backwards;
+}
+
+.hero-content .hero-subtitle {
+  margin-bottom: 16px;
+}
+
+.hero-content .hero-goal {
+  max-width: 34em;
+  margin: 0 auto 40px;
+  font-size: 18px;
+  line-height: 1.5;
+  opacity: 0.9;
 }
 
 /* ========== BOUTONS CTA ========== */
@@ -229,7 +247,8 @@ nav {
 
 .btn-primary {
   background: linear-gradient(135deg, var(--color-accent), var(--color-warm));
-  color: white;
+  /* Texte foncé : le blanc sur ce dégradé n'avait qu'un contraste de 2,3 à 3:1 */
+  color: var(--color-ink);
   box-shadow: 0 5px 20px rgba(189, 131, 184, 0.4);
 }
 
@@ -246,6 +265,7 @@ nav {
 
 .btn-secondary:hover {
   background: var(--color-accent);
+  color: var(--color-ink);
   transform: translateY(-3px);
   box-shadow: 0 8px 30px rgba(189, 131, 184, 0.4);
 }
@@ -289,23 +309,20 @@ nav {
   }
 
   .hero-content p {
-    font-size: 16px;
+    font-size: 17px;
+  }
+
+  .hero-content .hero-goal {
+    font-size: 15px;
   }
 
   .cta-buttons {
     flex-direction: column;
     gap: 15px;
+    max-width: 320px;
+    margin: 0 auto;
   }
 
-  /* Bulles plus petites sur mobile */
-  .bubble {
-    width: calc(var(--size) * 0.6) !important;
-    height: calc(var(--size) * 0.6) !important;
-  }
-
-  .lang-icon {
-    font-size: calc(var(--size) * 0.15);
-  }
 }
 
 @media (max-width: 480px) {
@@ -326,77 +343,69 @@ nav {
   }
 }
 
-/* Styles pour les bulles */
+/* Position des bulles : sur les bords, loin du centre */
 .bubble-1 {
-  --size: 250px;
-  --position-x: 80%;
-  --position-y: 30%;
+  --size: 200px;
+  --position-x: 8%;
+  --position-y: 24%;
   --duration: 8s;
   --delay: 0s;
 }
 
 .bubble-2 {
-  --size: 180px;
-  --position-x: 15%;
+  --size: 150px;
+  --position-x: 93%;
   --position-y: 20%;
   --duration: 10s;
   --delay: 1s;
 }
 
 .bubble-3 {
-  --size: 140px;
-  --position-x: 25%;
-  --position-y: 60%;
-  --duration: 12s;
-  --delay: 2s;
-}
-
-.bubble-4 {
-  --size: 200px;
-  --position-x: 70%;
-  --position-y: 65%;
+  --size: 190px;
+  --position-x: 91%;
+  --position-y: 76%;
   --duration: 9s;
   --delay: 0.5s;
 }
 
+.bubble-4 {
+  --size: 170px;
+  --position-x: 9%;
+  --position-y: 80%;
+  --duration: 12s;
+  --delay: 2s;
+}
+
 .bubble-5 {
   --size: 120px;
-  --position-x: 10%;
-  --position-y: 75%;
+  --position-x: 30%;
+  --position-y: 12%;
   --duration: 11s;
   --delay: 3s;
 }
 
 .bubble-6 {
-  --size: 160px;
-  --position-x: 85%;
-  --position-y: 80%;
+  --size: 130px;
+  --position-x: 72%;
+  --position-y: 90%;
   --duration: 13s;
   --delay: 1.5s;
 }
 
 .bubble-7 {
-  --size: 100px;
-  --position-x: 45%;
-  --position-y: 25%;
+  --size: 110px;
+  --position-x: 70%;
+  --position-y: 12%;
   --duration: 10s;
   --delay: 2.5s;
 }
 
 .bubble-8 {
-  --size: 130px;
-  --position-x: 55%;
-  --position-y: 85%;
+  --size: 120px;
+  --position-x: 28%;
+  --position-y: 90%;
   --duration: 14s;
   --delay: 0.8s;
-}
-
-.bubble-9 {
-  --size: 90px;
-  --position-x: 35%;
-  --position-y: 40%;
-  --duration: 11s;
-  --delay: 3.5s;
 }
 
 /* Enlever le soulignement des bulles */
@@ -412,4 +421,42 @@ nav {
 .bubble:focus {
   text-decoration: none;
   color: inherit;
+}
+
+@media (max-width: 768px) {
+  /* Sur tablette et mobile, les bulles se rangent en haut et en bas
+     de l'écran, loin du titre et des boutons */
+  .bubble {
+    --scale: 0.5;
+  }
+
+  .bubble-1 { --position-x: 10%; --position-y: 16%; }
+  .bubble-2 { --position-x: 36%; --position-y: 13%; }
+  .bubble-3 { --position-x: 64%; --position-y: 16%; }
+  .bubble-4 { --position-x: 90%; --position-y: 13%; }
+  .bubble-5 { --position-x: 10%; --position-y: 90%; }
+  .bubble-6 { --position-x: 36%; --position-y: 93%; }
+  .bubble-7 { --position-x: 64%; --position-y: 90%; }
+  .bubble-8 { --position-x: 90%; --position-y: 93%; }
+}
+
+/* ========== ACCESSIBILITÉ ========== */
+a:focus-visible,
+button:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

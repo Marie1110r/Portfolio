@@ -29,7 +29,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 30px;
-  max-width: 1200px;
+  max-width: 800px;
   margin: 0 auto 60px;
 }
 
@@ -67,10 +67,6 @@
   background: linear-gradient(135deg, #f1916d, #bd83b8);
 }
 
-.phone-icon {
-  background: linear-gradient(135deg, #473e66, #bd83b8);
-}
-
 .linkedin-icon {
   background: linear-gradient(135deg, #0077b5, #00a0dc);
 }
@@ -106,7 +102,8 @@
 
 .btn-primary {
   background: linear-gradient(135deg, #f1916d, #bd83b8);
-  color: white;
+  /* Texte foncé pour un contraste suffisant sur le dégradé */
+  color: var(--color-ink);
 }
 
 .btn-primary:hover {
@@ -114,18 +111,9 @@
   box-shadow: 0 10px 30px rgba(241, 145, 109, 0.4);
 }
 
-.btn-secondary {
-  background: linear-gradient(135deg, #473e66, #bd83b8);
-  color: white;
-}
-
-.btn-secondary:hover {
-  transform: scale(1.05);
-  box-shadow: 0 10px 30px rgba(71, 62, 102, 0.4);
-}
-
 .btn-linkedin {
-  background: linear-gradient(135deg, #0077b5, #00a0dc);
+  /* Bleu LinkedIn uni : le blanc reste lisible partout sur le bouton */
+  background: #0077b5;
   color: white;
 }
 

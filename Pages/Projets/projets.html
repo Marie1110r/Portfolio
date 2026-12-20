@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mon Profil - Portfolio</title>
+    <title>Projets - Portfolio</title>
     <link rel="stylesheet" href="/Portfolio/style.css" />
     <link rel="stylesheet" href="projets.css" />
     <link
@@ -24,261 +24,178 @@
     </nav>
 
     <!-- FORMES FLOTTANTES -->
-    <div class="floating-shapes">
+    <div class="floating-shapes" aria-hidden="true">
       <div class="shape shape-1"></div>
       <div class="shape shape-2"></div>
       <div class="shape shape-3"></div>
     </div>
 
-    <!-- HERO PROJETS -->
-    <section class="projects-hero">
-      <div class="container">
-        <h1 class="hero-title">Mes Projets</h1>
-        <p class="hero-subtitle">
-          Découvrez mes réalisations classées par langage
-        </p>
-      </div>
-    </section>
-
-    <!-- PROJETS PYTHON -->
-    <section class="projects-section">
-      <div class="container">
-        <div class="language-header">
-          <h2 class="language-title">🐍 Python</h2>
-          <div class="language-line"></div>
+    <main>
+      <!-- HERO PROJETS -->
+      <section class="projects-hero">
+        <div class="container">
+          <h1 class="hero-title">Mes Projets</h1>
+          <p class="hero-subtitle">
+            Projets d'école et projets personnels, avec leur code sur GitHub.
+          </p>
         </div>
+      </section>
 
-        <div class="projects-grid">
-          <!-- Projet 1 -->
-          <div class="project-card">
-            <div class="project-content">
-              <h3 class="project-title">Nom du Projet Python 1</h3>
-              <p class="project-description">
-                Description courte du projet. Expliquez ce qu'il fait et
-                pourquoi vous l'avez créé.
-              </p>
+      <!-- GRILLE DE PROJETS -->
+      <section class="projects-section" aria-label="Liste des projets">
+        <div class="container projects-grid">
+          <article class="project-card project-card--featured">
+            <h2 class="project-title">Alarme Arduino à code</h2>
+            <p class="project-description">
+              Un capteur ultrason détecte une présence et allume une alerte. Seul le bon code tapé sur un clavier 4x4 désactive l'alarme et ouvre la porte, pilotée par un servomoteur.
+            </p>
+            <ul class="project-tags" aria-label="Technologies">
+                <li>Arduino</li>
+                <li>C++</li>
+                <li>Électronique</li>
+                <li>Sécurité</li>
+            </ul>
+            <div class="project-links">
               <a
-                href="https://github.com/ton-username/projet1"
+                href="https://github.com/Marie1110r/alarme-arduino"
                 target="_blank"
+                rel="noopener"
                 class="project-link"
               >
+                <i class="fab fa-github" aria-hidden="true"></i>
                 <span>Voir sur GitHub</span>
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                >
-                  <path
-                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
-                  />
-                </svg>
+                <span class="visually-hidden">(nouvel onglet)</span>
               </a>
             </div>
-          </div>
-
-          <!-- Projet 2 -->
-          <div class="project-card">
-            <div class="project-content">
-              <h3 class="project-title">Nom du Projet Python 2</h3>
-              <p class="project-description">
-                Description courte du projet. Expliquez ce qu'il fait et
-                pourquoi vous l'avez créé.
-              </p>
+          </article>
+          <article class="project-card project-card--featured">
+            <h2 class="project-title">API Pizzas</h2>
+            <p class="project-description">
+              Une API REST en Django qui sert un catalogue de pizzas en JSON, et un client JavaScript qui affiche la liste et le détail de chaque pizza. Projet de L2.
+            </p>
+            <ul class="project-tags" aria-label="Technologies">
+                <li>Python</li>
+                <li>Django REST Framework</li>
+                <li>JavaScript</li>
+                <li>API</li>
+            </ul>
+            <div class="project-links">
               <a
-                href="https://github.com/ton-username/projet2"
+                href="https://github.com/Marie1110r/pizzaproject"
                 target="_blank"
+                rel="noopener"
                 class="project-link"
               >
+                <i class="fab fa-github" aria-hidden="true"></i>
                 <span>Voir sur GitHub</span>
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                >
-                  <path
-                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
-                  />
-                </svg>
+                <span class="visually-hidden">(nouvel onglet)</span>
               </a>
             </div>
-          </div>
-
-          <!-- Projet 3 -->
-          <div class="project-card">
-            <div class="project-content">
-              <h3 class="project-title">Nom du Projet Python 3</h3>
-              <p class="project-description">
-                Description courte du projet. Expliquez ce qu'il fait et
-                pourquoi vous l'avez créé.
-              </p>
+          </article>
+          <article class="project-card">
+            <h2 class="project-title">Station météo connectée</h2>
+            <p class="project-description">
+              Projet de BTS : un Arduino mesure la température et pilote un ventilateur, les mesures sont stockées en MySQL. Le dépôt contient le tableau de bord web, qui affiche les données en direct et l'historique sur un graphique.
+            </p>
+            <ul class="project-tags" aria-label="Technologies">
+                <li>JavaScript</li>
+                <li>Chart.js</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+            </ul>
+            <div class="project-links">
               <a
-                href="https://github.com/ton-username/projet3"
+                href="https://github.com/Marie1110r/station-meteo"
                 target="_blank"
+                rel="noopener"
                 class="project-link"
               >
+                <i class="fab fa-github" aria-hidden="true"></i>
                 <span>Voir sur GitHub</span>
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                >
-                  <path
-                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
-                  />
-                </svg>
+                <span class="visually-hidden">(nouvel onglet)</span>
               </a>
             </div>
-          </div>
+          </article>
+          <article class="project-card">
+            <h2 class="project-title">Compteur Android</h2>
+            <p class="project-description">
+              Application de compteur avec animations, couleurs selon la valeur et statistiques (clics, maximum, minimum).
+            </p>
+            <ul class="project-tags" aria-label="Technologies">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Android</li>
+            </ul>
+            <div class="project-links">
+              <a
+                href="https://github.com/Marie1110r/compteur-android"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+              >
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span>Voir sur GitHub</span>
+                <span class="visually-hidden">(nouvel onglet)</span>
+              </a>
+            </div>
+          </article>
+          <article class="project-card">
+            <h2 class="project-title">Jeux en C++</h2>
+            <p class="project-description">
+              Snake et morpion jouables dans le terminal Windows.
+            </p>
+            <ul class="project-tags" aria-label="Technologies">
+                <li>C++</li>
+                <li>Algorithmique</li>
+            </ul>
+            <div class="project-links">
+              <a
+                href="https://github.com/Marie1110r/jeux-cpp"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+              >
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span>Voir sur GitHub</span>
+                <span class="visually-hidden">(nouvel onglet)</span>
+              </a>
+            </div>
+          </article>
+          <article class="project-card">
+            <h2 class="project-title">Calculatrice et morpion web</h2>
+            <p class="project-description">
+              Deux petites applications dans le navigateur, avec saisie au clavier pour la calculatrice.
+            </p>
+            <ul class="project-tags" aria-label="Technologies">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a
+                href="https://github.com/Marie1110r/calculatrice"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+              >
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span>Calculatrice sur GitHub</span>
+                <span class="visually-hidden">(nouvel onglet)</span>
+              </a>
+              <a
+                href="https://github.com/Marie1110r/morpion"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+              >
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span>Morpion sur GitHub</span>
+                <span class="visually-hidden">(nouvel onglet)</span>
+              </a>
+            </div>
+          </article>
         </div>
-      </div>
-    </section>
-
-    <!-- PROJETS WEB -->
-    <section class="projects-section">
-      <div class="container">
-        <div class="language-header">
-          <h2 class="language-title">🌐 HTML/CSS/JS</h2>
-          <div class="language-line"></div>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Projet 1 -->
-          <div class="project-card">
-            <div class="project-content">
-              <h3 class="project-title">Nom du Projet Web 1</h3>
-              <p class="project-description">
-                Description courte du projet web. Site responsive, application
-                interactive, etc.
-              </p>
-              <a
-                href="https://github.com/ton-username/projet-web1"
-                target="_blank"
-                class="project-link"
-              >
-                <span>Voir sur GitHub</span>
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                >
-                  <path
-                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- Projet 2 -->
-          <div class="project-card">
-            <div class="project-content">
-              <h3 class="project-title">Nom du Projet Web 2</h3>
-              <p class="project-description">
-                Description courte du projet web. Site responsive, application
-                interactive, etc.
-              </p>
-              <a
-                href="https://github.com/ton-username/projet-web2"
-                target="_blank"
-                class="project-link"
-              >
-                <span>Voir sur GitHub</span>
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                >
-                  <path
-                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJETS C++ -->
-    <section class="projects-section">
-      <div class="container">
-        <div class="language-header">
-          <h2 class="language-title">⚙️ C++</h2>
-          <div class="language-line"></div>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Projet 1 -->
-          <div class="project-card">
-            <div class="project-content">
-              <h3 class="project-title">Nom du Projet C++ 1</h3>
-              <p class="project-description">
-                Description courte du projet C++. Programme système, jeu,
-                algorithme, etc.
-              </p>
-              <a
-                href="https://github.com/ton-username/projet-cpp1"
-                target="_blank"
-                class="project-link"
-              >
-                <span>Voir sur GitHub</span>
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                >
-                  <path
-                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- Projet 2 -->
-          <div class="project-card">
-            <div class="project-content">
-              <h3 class="project-title">Nom du Projet C++ 2</h3>
-              <p class="project-description">
-                Description courte du projet C++. Programme système, jeu,
-                algorithme, etc.
-              </p>
-              <a
-                href="https://github.com/ton-username/projet-cpp2"
-                target="_blank"
-                class="project-link"
-              >
-                <span>Voir sur GitHub</span>
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                >
-                  <path
-                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <script src="script.js"></script>
+      </section>
+    </main>
   </body>
 </html>
